@@ -13,6 +13,28 @@
 
 ### 1.3: Binario a Hexadecimal 
 
+* 10101100 = AC
+* 111100001111 = F0F
+* 1010101010101010 = AAAA
+
+### 1.4: Convertir de octal a decimal:
+
+* 17 = 15
+* 254 = 172
+* 777 = 511
+
+# Nivel 2: Aritmética binaria básica
+
+### 2.1: 
+
+
+
+
+
+
+
+
+
 
 
 
