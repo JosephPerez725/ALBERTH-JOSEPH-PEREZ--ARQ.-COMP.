@@ -3,7 +3,8 @@
 Este proyecto es un simulador interactivo de una CPU de 8 bits y su Memoria Principal, desarrollado en Google Sheets utilizando Google Apps Script. Modela el núcleo de procesamiento y las fases del ciclo de instrucción de la Arquitectura Von Neumann.
 
 ## Enlace al Simulador
-[AQUÍ_EL_LINK_DE_GOOGLE_SHEET]
+https://docs.google.com/spreadsheets/d/13ZBPD2EFekA0eC6JKnpVndki2C8IHVJl1lsLG-PGoiA/edit?usp=sharing
+
 
 ## Diagrama de la Arquitectura del CPU
 
